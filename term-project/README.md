@@ -25,3 +25,4 @@
 | 코스 지역 필터 | `Spots.jsx` | 10주차 map, filter |
 | 컨디션 경고 배너 | `WarningBanner.jsx`, `ConditionTracker.jsx` | 9주차 조건부 렌더링 |
 | 페이스 변환기 | `PaceConverter.jsx` | 12주차 state 끌어올리기 |
+
