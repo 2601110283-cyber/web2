@@ -1,16 +1,27 @@
-# React + Vite
+# STRIDE : Step to Master (React Term Project)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+1학기에 만든 STRIDE 러닝 사이트를 React 함수형 컴포넌트로 옮긴 프로젝트입니다.
 
-Currently, two official plugins are available:
+## 실행 방법
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+1. `cd term-project`
+2. `npm install`
+3. `npm run dev`
 
-## React Compiler
+## 페이지 (3개)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+| 주소 | 파일 | 내용 |
+|---|---|---|
+| `/` | `pages/Home.jsx` | 배너, 바로가기 창, 자세 가이드, 건강 리포트 |
+| `/diary` | `pages/Diary.jsx` | 칼로리 계산기, 페이스 변환기, 러닝 기록, 컨디션 게이지 |
+| `/spots` | `pages/Spots.jsx` | 대표 러닝 코스 |
 
-## Expanding the Oxlint configuration
+## 추가 기능 (5가지)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+| 기능 | 파일 | 활용한 수업 내용 |
+|---|---|---|
+| 다크·라이트 모드 | `ThemeContext.jsx`, `App.jsx`, `Header.jsx` | 14주차 Context |
+| 기록 삭제 확인 창 | `ConfirmDialog.jsx`, `RunLog.jsx` | 4주차 ConfirmDialog, 13주차 Dialog |
+| 코스 지역 필터 | `Spots.jsx` | 10주차 map, filter |
+| 컨디션 경고 배너 | `WarningBanner.jsx`, `ConditionTracker.jsx` | 9주차 조건부 렌더링 |
+| 페이스 변환기 | `PaceConverter.jsx` | 12주차 state 끌어올리기 |
